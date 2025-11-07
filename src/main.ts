@@ -146,6 +146,10 @@ const providers: CreateAnthropicProxyOptions["providers"] = {
     apiKey: process.env.XAI_API_KEY,
     baseURL: process.env.XAI_API_URL,
   }),
+  voidai: createOpenAI({
+    apiKey: process.env.VOIDAI_API_KEY || "dummy-key",
+    baseURL: process.env.VOIDAI_API_URL || "http://localhost:8000/v1",
+  }),
 };
 
 // We exclude this by default, because the Claude Code
